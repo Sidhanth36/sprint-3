@@ -1,0 +1,12 @@
+In Sprint 3, the code moved closer to a more complete patient self-service system. At this stage, the focus was on extending the existing portal so that the patient could do more after logging in. 
+The main Sprint 3 stories were viewing doctor availability, securely viewing medical records, and managing appointments.
+This sprint was important because it turned the earlier prototype into a more useful and practical system. 
+
+From the coding side, Sprint 3 built on the earlier forms and added stronger use of the MedicalRecordsForm and MyAppointmentsForm. 
+The MedicalRecordsForm now became more important because it represented secure access to patient data after login. 
+The patient was not only able to enter the system, but also to use it for a meaningful healthcare purpose by reviewing diagnosis, treatment, and prescription details.
+
+Another major development in Sprint 3 was the use of the MyAppointmentsForm, which added appointment management to the system. 
+This made the project more complete because patients could now review their booked appointments and manage them rather than only creating new ones.
+The code at this stage reflected a broader patient journey: logging in, checking information, viewing records, booking appointments, and managing existing bookings. 
+Compared with Sprint 2, Sprint 3 showed that the project had progressed from a connected prototype into a more complete patient portal with stronger functionality and better overall usefulness
