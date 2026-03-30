@@ -1,0 +1,31 @@
+
+
+Sprint 3 focused on extending the NHS Patient-Centric Hospital System into a more complete and useful patient self-service platform. At this stage, the team selected three important user stories that strengthen the system after login and improve the overall patient experience. These stories were chosen because they support the main goal of the project, which is to provide patients with a secure and convenient way to manage their healthcare needs online.
+
+# US-01 – View Doctor Availability
+
+As a patient, I want to view a doctor’s available appointment slots so that I can choose a suitable date and time before making a booking.
+
+This user story was selected because doctor availability is an essential part of a patient-centred booking system. Before a patient confirms an appointment, they need to know which doctors are available and what time slots can actually be booked. This helps make the booking process more realistic, more efficient, and easier for the patient to use.
+
+In Sprint 3, this feature focused on showing available doctor time slots in a clearer and more connected way. The aim was to improve the overall workflow by allowing patients to review available slots before proceeding with appointment management. This story also supports a better user experience by helping patients make informed choices about their healthcare appointments.
+
+# US-02 – View Medical Records Securely
+
+As a patient, I want to access my personal medical records securely so that I can review my diagnosis, treatment, and prescriptions.
+
+This user story was selected because secure access to medical records is one of the most important requirements of the hospital system. Patients need a reliable and private way to review their healthcare information without relying on face-to-face contact or paper records. This feature supports transparency, patient awareness, and better access to personal healthcare data.
+
+In Sprint 3, this feature focused on improving the way medical records are displayed and protected within the system. The intention was to ensure that only the logged-in patient could access their own information and that the records would be shown in a clear and organised format. This helped strengthen both the usefulness and the security of the patient portal.
+
+# US-03 – Manage Appointments
+
+As a patient, I want to view, cancel, and reschedule my appointments so that I can manage my bookings more easily without contacting reception.
+
+This user story was selected because appointment management is an important extension of the booking process and gives the patient more control over their healthcare schedule. A patient-centred hospital system should not only allow appointments to be booked, but should also allow patients to review existing bookings and make changes when necessary.
+
+In Sprint 3, this feature focused on giving patients more flexibility after an appointment had already been created. The system supports viewing appointment details, cancelling scheduled bookings, and rescheduling appointments when another suitable slot is available. This story adds more practical value to the system and makes the hospital portal more complete and useful for everyday patient needs.
+
+# Sprint 3 Summary
+
+Together, these three user stories helped bring the NHS Patient-Centric Hospital System closer to a complete working prototype in Sprint 3. Doctor availability improved the booking journey, secure medical record access strengthened the patient portal, and appointment management gave users greater control over their existing bookings. These stories were selected because they directly support the project objectives and demonstrate meaningful progress from the work completed in Sprint 1 and Sprint 2.
